@@ -138,7 +138,7 @@ reboot `samba`:
 ```
 sudo systemctl restart smbd
 ```
-# DISABLE LAPTOP KAYBOARD
+# DISABLE LAPTOP KAYBOARD (xorg)
 list devices and find keyboard's id:
 ```
 xinput list
