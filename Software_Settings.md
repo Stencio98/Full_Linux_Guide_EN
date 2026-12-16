@@ -23,6 +23,7 @@ sometimes check firmware updater
 # check update
 fwupdmgr refresh
 fwupdmgr get-updates
+fwupdmgr update
 ```
 
 
