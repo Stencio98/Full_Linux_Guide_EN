@@ -3,6 +3,7 @@
 # check update
 fwupdmgr refresh
 fwupdmgr get-updates
+fwupdmgr update
 ```
 
 # WHAT TYPE OF ARCHITECTURE DO I HAVE?
