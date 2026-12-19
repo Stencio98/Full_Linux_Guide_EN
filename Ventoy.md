@@ -10,7 +10,7 @@ Benefits include:
 
 For just one ISO that you rarely change, a standard bootable USB may be simpler. Ventoy can also require extra steps for Secure Boot on some computers.
 
-# ISSUE WITH OLD PC (not tested yet, solved installing ubuntu instead)
+# ISSUE INSTALLATION LINUX MINT WITH OLD PC (not tested yet, solved installing ubuntu instead)
 
 On some older PCs, it’s possible that Mint ISOs aren’t detected at startup, whereas Ubuntu ISOs are; could Ventoy "solve" this issue with the Mint ISO not being recognized?
 Yes, it is possible. Ventoy boots ISO files via its own menu and can bypass firmware compatibility issues that might otherwise prevent a Mint ISO from booting directly—for instance, issues related to UEFI/Legacy modes or bootloader handling.
