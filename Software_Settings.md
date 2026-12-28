@@ -90,4 +90,10 @@ $ cat diff.diff | grep --color=always -C 15 "Get_Airspeed_Validity"
 # You can write the same command more simply, without cat:
 grep --color=always -C 15 "Get_Airspeed_Validity" diff.diff
 ```
+# PROTON (steam) OLD GPU FIX
+add to the game's launch options:
+```
+PROTON_USE_WINED3D=1 %command%
+```
+It works because it changes the graphics "translator" used by Proton, completely bypassing the need for a Vulkan-compatible graphics card.
 
