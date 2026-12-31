@@ -95,5 +95,5 @@ add to the game's launch options:
 ```
 PROTON_USE_WINED3D=1 %command%
 ```
-It works because it changes the graphics "translator" used by Proton, completely bypassing the need for a Vulkan-compatible graphics card.
+It works because it changes the graphics "translator" used by Proton, completely bypassing the need for a Vulkan-compatible graphics card, but with lower performance.
 
